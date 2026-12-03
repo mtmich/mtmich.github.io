@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>秋雩_秋雩代表作品解读_秋雩影像创作者社区</title>
+<meta name="description" content="秋雩官方网站，聚焦秋雩最知名的2个作品与原创影像创作，呈现创作者社区、精品内容与品牌故事，为观众提供高清正版作品解析与幕后访谈。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2320242b'/%3E%3Cpath d='M18 44c6-14 22-22 30-24-4 10-12 22-24 26z' fill='%23f2b134'/%3E%3Ccircle cx='22' cy='20' r='4' fill='%23e7e3da'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#20242b;
+  --bg2:#272c35;
+  --panel:#2e343f;
+  --ink:#ece9e2;
+  --muted:#a9aeb8;
+  --line:#3a414d;
+  --neon:#c8ff3d;
+  --neon2:#7de2ff;
+  --amber:#f2b134;
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;letter-spacing:.2px}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer;border:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.kw{color:var(--neon)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+
+/* sticky bar */
+.sticky-top{position:sticky;top:0;z-index:80}
+.notice{
+  background:linear-gradient(90deg,#c8ff3d,#7de2ff 60%,#f2b134);
+  color:#16202a;font-size:13px;font-weight:700;
+}
+.notice .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:8px 20px;flex-wrap:wrap}
+.notice b{background:#16202a;color:var(--neon);border-radius:6px;padding:1px 8px;font-size:12px;letter-spacing:1px}
+.notice span{overflow:hidden;text-overflow:ellipsis}
+header{
+  background:rgba(32,36,43,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:22px;padding:12px 20px;max-width:var(--max);margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:2px;white-space:nowrap}
+.brand .dot{width:26px;height:26px;border-radius:9px;background:linear-gradient(135deg,var(--neon),var(--neon2));display:grid;place-items:center;color:#16202a;font-size:13px;font-weight:900}
+.nav-links{display:flex;gap:20px;font-size:14.5px;color:var(--muted);flex:1}
+.nav-links a:hover{color:var(--neon)}
+.nav-tools{display:flex;gap:10px;align-items:center}
+.search{display:flex;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;gap:6px}
+.search input{background:transparent;border:none;outline:none;color:var(--ink);width:150px;font-size:13.5px}
+.search input::placeholder{color:#7d8490}
+.search button{background:var(--neon);color:#16202a;border-radius:999px;padding:5px 12px;font-weight:800;font-size:13px}
+.burger{display:none;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:7px 11px;font-size:16px}
+.search-hint{font-size:13px;color:var(--neon2);padding:0 20px 10px;max-width:var(--max);margin:0 auto;display:none}
+.search-hint.on{display:block}
+
+/* hero */
+.hero{padding:56px 0 40px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% 40%;height:420px;background:radial-gradient(circle,rgba(200,255,61,.10),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:2px;color:var(--neon);border:1px solid rgba(200,255,61,.4);border-radius:999px;padding:5px 14px;margin-bottom:20px}
+h1{font-size:clamp(34px,5vw,58px);letter-spacing:1px}
+h1 .thin{display:block;font-size:.44em;font-weight:600;color:var(--muted);letter-spacing:3px;margin-top:12px}
+.hero-lead{margin:20px 0 22px;color:#c3c8d1;font-size:16px;max-width:560px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:24px 0 26px}
+.stat b{display:block;font-size:27px;color:var(--neon);font-weight:900;letter-spacing:.5px}
+.stat span{font-size:12.5px;color:var(--muted);letter-spacing:1px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:12px;font-weight:800;font-size:14.5px;transition:.2s}
+.btn-p{background:var(--neon);color:#16202a}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(200,255,61,.25)}
+.btn-g{border:1px solid var(--line);color:var(--ink);background:var(--panel)}
+.btn-g:hover{border-color:var(--neon);color:var(--neon)}
+.hero-fig{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hero-fig img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-fig figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;background:linear-gradient(transparent,rgba(18,21,26,.92));font-size:13px;color:#d4d8df}
+.badge-live{position:absolute;top:14px;left:14px;background:rgba(22,32,42,.85);border:1px solid rgba(200,255,61,.5);color:var(--neon);font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;letter-spacing:1px}
+
+/* section base */
+section{padding:52px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.sec-head h2{font-size:clamp(23px,3vw,32px)}
+.sec-head h2 em{font-style:normal;color:var(--neon)}
+.sec-head p{color:var(--muted);font-size:14px;max-width:520px}
+.alt{background:var(--bg2)}
+
+/* focus */
+.focus{display:grid;grid-template-columns:1.05fr .95fr;gap:26px}
+.focus-main{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-body{padding:22px}
+.tag{display:inline-block;font-size:12px;color:var(--neon2);border:1px solid rgba(125,226,255,.35);border-radius:6px;padding:2px 9px;margin:0 6px 6px 0}
+.tag.g{color:var(--neon);border-color:rgba(200,255,61,.35)}
+.tag.a{color:var(--amber);border-color:rgba(242,177,52,.35)}
+.focus-main h3{font-size:21px;margin:8px 0 10px}
+.focus-main p{color:#b9bfc9;font-size:14.5px}
+.meta{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#8b919c;margin-top:14px}
+.focus-list{display:flex;flex-direction:column;gap:14px}
+.mini{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:.2s}
+.mini:hover{border-color:var(--neon);transform:translateX(4px)}
+.mini h4{font-size:15.5px;margin-bottom:6px}
+.mini p{font-size:13px;color:#9aa1ac}
+.actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.act{background:transparent;border:1px solid var(--line);color:#a9aeb8;border-radius:8px;padding:3px 10px;font-size:12px;transition:.15s}
+.act:hover{border-color:var(--neon2);color:var(--neon2)}
+.act.liked{color:var(--neon);border-color:var(--neon)}
+.act.faved{color:var(--amber);border-color:var(--amber)}
+
+/* video list */
+.vlist{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.vrow{display:grid;grid-template-columns:56px 1fr auto;gap:18px;padding:20px 4px;border-bottom:1px solid var(--line);align-items:start;transition:.2s}
+.vrow:hover{background:rgba(255,255,255,.025)}
+.vnum{font-family:ui-monospace,monospace;font-size:20px;font-weight:800;color:#4d5563;padding-top:2px}
+.vrow h4{font-size:16.5px;margin-bottom:6px}
+.vrow h4:hover{color:var(--neon)}
+.vrow p{font-size:13.5px;color:#9aa1ac;max-width:720px}
+.vdata{text-align:right;font-size:12px;color:#8b919c;white-space:nowrap;line-height:1.9}
+.vdata b{color:var(--neon2);font-weight:700}
+
+/* creators */
+.creators{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.creator{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.22s}
+.creator:hover{border-color:var(--neon2);transform:translateY(-4px)}
+.avatar{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:19px;color:#16202a;margin-bottom:12px}
+.creator h3{font-size:16.5px}
+.creator .field{font-size:12.5px;color:var(--neon);letter-spacing:1px;margin:4px 0 8px}
+.creator p{font-size:13px;color:#9aa1ac}
+.cdata{display:flex;gap:16px;margin-top:12px;font-size:12px;color:#8b919c}
+.cdata b{color:var(--ink)}
+
+/* topics */
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.topic{background:linear-gradient(160deg,#313845,#272c35);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px}
+.topic .status{font-size:12px;color:var(--amber)}
+.topic h3{font-size:18px}
+.topic ul li{font-size:13.5px;color:#a9aeb8;padding-left:14px;position:relative;margin-top:6px}
+.topic ul li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--neon)}
+.topic img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-top:4px}
+
+/* review / comments */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmt{background:var(--panel);border-left:3px solid var(--neon);border-radius:12px;padding:16px 18px}
+.cmt .who{font-size:13px;color:var(--neon2);font-weight:700;margin-bottom:6px}
+.cmt p{font-size:13.5px;color:#b3b9c3}
+.score{display:flex;gap:14px;align-items:baseline;margin-top:6px;font-size:12px;color:#8b919c}
+
+/* parser article */
+.article{max-width:900px}
+.article h3{margin:26px 0 10px;font-size:19px;color:var(--neon)}
+.article p{color:#bcc2cc;font-size:15px;margin-bottom:12px}
+.article blockquote{margin:18px 0;padding:14px 20px;border-left:3px solid var(--neon2);background:rgba(125,226,255,.05);border-radius:0 10px 10px 0;color:#cfd4dc;font-size:14.5px}
+
+/* news & partners */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:26px}
+.news li{display:flex;gap:16px;padding:13px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.news time{color:var(--neon);font-family:ui-monospace,monospace;font-size:12.5px;white-space:nowrap;padding-top:3px}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.partner{border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center;font-size:14px;font-weight:700;color:#c3c8d1;background:var(--panel)}
+.partner small{display:block;font-weight:400;font-size:11.5px;color:#7d8490;margin-top:4px;letter-spacing:1px}
+
+/* faq */
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+details[open]{border-color:var(--neon)}
+summary{cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--neon);font-size:18px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{font-size:13.5px;color:#a9aeb8;margin-top:10px}
+
+/* footer */
+footer{background:#171a20;border-top:1px solid var(--line);padding:48px 0 26px;margin-top:20px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:32px}
+footer h4{font-size:14px;letter-spacing:1.5px;color:var(--neon);margin-bottom:12px}
+footer li{font-size:13px;color:#8b919c;margin-bottom:8px}
+footer li a:hover{color:var(--neon)}
+.fbottom{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#6f7681}
+
+/* toast + modal + top */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,30px);background:#16202a;color:var(--neon);border:1px solid var(--neon);padding:10px 22px;border-radius:999px;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:120}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(10,12,16,.75);display:none;place-items:center;z-index:110;padding:20px}
+.modal-mask.on{display:grid}
+.modal{background:var(--bg2);border:1px solid var(--line);border-radius:18px;max-width:520px;width:100%;padding:26px;position:relative}
+.modal h3{color:var(--neon);margin-bottom:10px}
+.modal p{font-size:14px;color:#b3b9c3;margin-bottom:8px}
+.modal .close{position:absolute;top:12px;right:14px;background:transparent;color:#8b919c;font-size:20px}
+#toTop{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--neon);color:#16202a;font-size:19px;font-weight:900;display:none;place-items:center;z-index:90;box-shadow:0 10px 24px rgba(200,255,61,.3)}
+#toTop.on{display:grid}
+
+@media (max-width:980px){
+  .hero-grid,.focus,.two-col,.topics{grid-template-columns:1fr}
+  .creators{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 20px 16px;display:none}
+  .nav-links.on{display:flex}
+  .nav-links a{padding:10px 0;border-bottom:1px dashed var(--line)}
+  .burger{display:block}
+  .search input{width:104px}
+  .creators,.comments,.partners,.fgrid{grid-template-columns:minmax(0,1fr)}
+  .vrow{grid-template-columns:38px 1fr;gap:12px}
+  .vdata{grid-column:2;text-align:left}
+  section{padding:40px 0}
+  .hero{padding:36px 0 26px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice">
+    <div class="wrap">
+      <span><b>官方发布</b>《秋水之外》4K 修复版上线 · 秋雩创作者圆桌第 6 期开放报名 · 社区投稿通道新增“幕后花絮”分类</span>
+      <span class="mono" style="font-size:12px;white-space:nowrap">2026.12.01 更新</span>
+    </div>
+  </div>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#top"><span class="dot">秋</span>秋雩 QIUYU</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#works">代表作品</a>
+        <a href="#videos">影像频道</a>
+        <a href="#creators">创作者</a>
+        <a href="#topics">专题企划</a>
+        <a href="#voices">口碑评价</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="nav-tools">
+        <div class="search">
+          <input id="searchInput" type="text" placeholder="搜索作品 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="burger" id="burger" type="button" aria-label="展开导航">☰</button>
+      </div>
+    </nav>
+    <div class="search-hint" id="searchHint"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">秋雩 官方网站 · 原创影像品牌</span>
+        <h1>秋雩<span class="thin">秋雩最知名的2个作品 · 官方影像与幕后全记录</span></h1>
+        <p class="hero-lead">作为深耕独立影像领域的原创视频品牌，秋雩以“真实、克制、有温度”的镜头语言，持续为观众与创作者搭建高品质内容生态。这里收录《秋水之外》与《雩落长街》两部代表作的高清正版内容、完整幕后档案与社区二创衍生。</p>
+        <div class="stats">
+          <div class="stat"><b data-count="128">128</b><span>部原创作品</span></div>
+          <div class="stat"><b data-count="46">46</b><span>位签约创作者</span></div>
+          <div class="stat"><b data-count="920">920</b><span>万社区观众</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn btn-p" href="#works">观看代表作</a>
+          <a class="btn btn-g" href="#creators">认识创作者</a>
+          <a class="btn btn-g" href="#submit" data-open="submit">投稿入口</a>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <span class="badge-live">正片 · 4K 修复</span>
+        <img alt="秋雩代表作《秋水之外》湖面晨雾与撑伞人物主视觉" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23222b36'/%3E%3Cstop offset='0.55' stop-color='%2338414d'/%3E%3Cstop offset='1' stop-color='%234e5763'/%3E%3C/linearGradient%3E%3ClinearGradient id='water' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%235e6975'/%3E%3Cstop offset='1' stop-color='%232a313b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23sky)'/%3E%3Ccircle cx='610' cy='140' r='58' fill='%23f2b134' opacity='0.55'/%3E%3Cpath d='M0 340 L120 300 L240 336 L380 292 L520 332 L660 296 L800 330 L800 372 L0 372 Z' fill='%232b333e'/%3E%3Crect y='368' width='800' height='232' fill='url(%23water)'/%3E%3Cg stroke='%23a8b1bb' stroke-opacity='0.28' stroke-width='2'%3E%3Cpath d='M40 420h210M300 446h260M120 476h180M420 500h300M60 530h240'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M330 470c-4-40 6-80 26-104' stroke='%23dfe4ea' stroke-width='4' fill='none'/%3E%3Cpath d='M300 380c22-30 76-40 106-16-30 22-72 26-106 16z' fill='%23c8ff3d' opacity='0.85'/%3E%3Cpath d='M354 372c16 2 34 8 48 20-20 4-38-2-48-20z' fill='%237de2ff' opacity='0.6'/%3E%3C/g%3E%3Cg fill='%23e7e3da' opacity='0.9'%3E%3Ccircle cx='176' cy='150' r='2.4'/%3E%3Ccircle cx='216' cy='186' r='1.7'/%3E%3Ccircle cx='120' cy='120' r='1.5'/%3E%3C/g%3E%3C/svg%3E">
+        <figcaption>《秋水之外》官方剧照 · 秋雩导演作品，获年度原创短片荣誉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>秋雩最知名的<em>2 个作品</em></h2>
+          <p>官方梳理代表作品的正片入口、创作背景与观看数据，是理解秋雩影像语言最直接的两扇门。</p>
+        </div>
+        <span class="tag g">高清正版</span>
+      </div>
+
+      <div class="focus">
+        <article class="focus-main">
+          <img alt="《秋水之外》正片封面：湖面倒影与人物剪影构图" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231d2a33'/%3E%3Cstop offset='1' stop-color='%233b4a3f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a1)'/%3E%3Cellipse cx='400' cy='330' rx='330' ry='70' fill='%2352756a' opacity='0.5'/%3E%3Cellipse cx='400' cy='330' rx='230' ry='42' fill='%237de2ff' opacity='0.16'/%3E%3Cpath d='M0 300 Q170 250 340 300 T800 292 L800 340 L0 340 Z' fill='%23262f2b'/%3E%3Cg fill='%23e9e6dd'%3E%3Ccircle cx='400' cy='196' r='20'/%3E%3Cpath d='M378 218h44l12 96h-68z'/%3E%3C/g%3E%3Cg stroke='%23c8ff3d' stroke-width='3' fill='none' opacity='0.85'%3E%3Cpath d='M300 150c26-18 56-26 88-24'/%3E%3Cpath d='M480 148c24 12 40 32 48 56'/%3E%3C/g%3E%3Ccircle cx='176' cy='120' r='3' fill='%23f2b134'/%3E%3Ccircle cx='640' cy='96' r='2' fill='%23f2b134'/%3E%3Crect x='22' y='22' width='112' height='30' rx='6' fill='%23c8ff3d'/%3E%3Ctext x='36' y='43' font-family='sans-serif' font-size='15' font-weight='bold' fill='%2316202a'%3E正片 4K%3C/text%3E%3C/svg%3E">
+          <div class="focus-body">
+            <span class="tag g">代表作 01</span><span class="tag">城市 · 情感</span><span class="tag a">年度荣誉</span>
+            <h3>《秋水之外》——在一座倒影城市里，找回说出口的勇气</h3>
+            <p>38 分钟的纪实短片，跟拍一位在江边旧书店工作的年轻人，用三个季节的等待讲述一次未完成的告别。秋雩以极简对白与长镜头调度，把城市水面当成第二主角，被观众称为“适合在秋天重看的作品”。</p>
+            <div class="meta">
+              <span>导演 秋雩</span><span>时长 38:12</span><span>播放 286.4 万</span><span>评分 9.4</span>
+            </div>
+            <div class="actions">
+              <button class="act" data-like type="button">♡ 点赞 <b>1.8万</b></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-share type="button">复制链接</button>
+              <button class="act" data-comment type="button">看评论</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <article class="mini">
+            <img alt="《雩落长街》老街雨夜灯光与行人长镜头封面" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:12px" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='b1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2314171d'/%3E%3Cstop offset='1' stop-color='%23262b36'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23b1)'/%3E%3Cg fill='%232f3641'%3E%3Crect x='0' y='150' width='150' height='300'/%3E%3Crect x='170' y='110' width='130' height='340'/%3E%3Crect x='320' y='170' width='110' height='280'/%3E%3Crect x='450' y='90' width='150' height='360'/%3E%3Crect x='620' y='140' width='180' height='310'/%3E%3C/g%3E%3Cg fill='%23f2b134' opacity='0.85'%3E%3Crect x='40' y='200' width='26' height='34' rx='3'/%3E%3Crect x='210' y='160' width='26' height='34' rx='3'/%3E%3Crect x='490' y='140' width='26' height='34' rx='3'/%3E%3Crect x='690' y='190' width='26' height='34' rx='3'/%3E%3C/g%3E%3Cg stroke='%237de2ff' stroke-width='2' opacity='0.45'%3E%3Cpath d='M60 300l-30 150M240 300l-20 150M520 300l-16 150M710 300l-22 150'/%3E%3C/g%3E%3Cg fill='%23c8ff3d'%3E%3Ccircle cx='392' cy='320' r='12'/%3E%3Cpath d='M378 336h28l8 78h-44z'/%3E%3C/g%3E%3Crect x='24' y='24' width='96' height='28' rx='5' fill='%237de2ff'/%3E%3Ctext x='36' y='44' font-family='sans-serif' font-size='14' font-weight='bold' fill='%23141a22'%3E幕后版%3C/text%3E%3C/svg%3E">
+            <span class="tag">代表作 02</span>
+            <h4>《雩落长街》——一条老街的 24 小时，与七次没按下的快门</h4>
+            <p>以雨夜长街为舞台的实验纪录，用七个路人的片段串成一部“城市夜曲”。秋雩首次尝试双机位跟拍，正片之外另发布幕后版，完整展示取景与取舍。</p>
+            <div class="meta"><span>时长 52:06</span><span>播放 214.7 万</span><span>评分 9.1</span></div>
+            <div class="actions">
+              <button class="act" data-like type="button">♡ 点赞 <b>1.2万</b></button>
+              <button class="act" data-fav type="button">☆ 收藏</button>
+              <button class="act" data-share type="button">复制链接</button>
+            </div>
+          </article>
+          <article class="mini">
+            <h4>两部作品的对照：秋雩为什么反复拍摄“等待”</h4>
+            <p>一部向内、一部向外；一部安静、一部喧闹。官方深度解析从叙事结构、声音设计与色调控制三方面拆解两部代表作的同源基因，帮助你更快读懂秋雩的创作方法。</p>
+            <div class="actions">
+              <a class="act" href="#analysis">阅读解析</a>
+              <button class="act" data-share type="button">分享</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="alt" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>影像频道 · <em>精品内容</em>持续更新</h2>
+          <p>秋雩官方发布的正片、花絮与幕后访谈集中收录，全部为高清正版内容，按主题与热度整理。</p>
+        </div>
+        <div class="actions">
+          <button class="act" data-tag="全部" type="button">全部</button>
+          <button class="act" data-tag="幕后" type="button">幕后</button>
+          <button class="act" data-tag="访谈" type="button">访谈</button>
+        </div>
+      </div>
+
+      <div class="vlist" id="videoList">
+        <article class="vrow" data-tag="正片">
+          <div class="vnum">01</div>
+          <div>
+            <h4>《秋水之外》4K 修复版 · 官方正片</h4>
+            <p>重新调色并重制声轨，补回当年未公开的 3 分钟结尾。适合第一次接触秋雩的观众，也是社区二创引用最多的版本。</p>
+            <span class="tag g">正片</span><span class="tag">城市探索</span><span class="tag">情感故事</span>
+            <div class="meta"><span>秋雩 官方</span><span>2026.11.28</span><span>播放 38.6 万</span><span>点赞 6.4 千</span><span>收藏 2.1 千</span></div>
+            <div class="actions"><button class="act" data-like type="button">♡ 点赞</button><button class="act" data-fav type="button">☆ 收藏</button><button class="act" data-share type="button">复制链接</button></div>
+          </div>
+          <div class="vdata">4K · HDR<br><b>9.5</b> 评分</div>
+        </article>
+
+        <article class="vrow" data-tag="幕后">
+          <div class="vnum">02</div>
+          <div>
+            <h4>《雩落长街》幕后：七次快门为什么最后只留两次</h4>
+            <p>摄影指导与秋雩同屏复盘雨夜实拍素材，讲清手持、稳定与声音采集的取舍逻辑，是影像爱好者最常收藏的一期。</p>
+            <span class="tag">幕后</span><span class="tag a">创作幕后</span><span class="tag">实用技巧</span>
+            <div class="meta"><span>秋雩 × 摄影组</span><span>2026.11.20</span><span>播放 22.1 万</span><span>点赞 4.9 千</span></div>
+            <div class="actions"><button class="act" data-like type="button">♡ 点赞</button><button class="act" data-fav type="button">☆ 收藏</button><button class="act" data-comment type="button">展开评论</button></div>
+          </div>
+          <div class="vdata">1080P<br><b>9.2</b> 评分</div>
+        </article>
+
+        <article class="vrow" data-tag="访谈">
+          <div class="vnum">03</div>
+          <div>
+            <h4>创作者圆桌第 5 期：把“真实”拍得不无聊，有多难</h4>
+            <p>四位社区创作者围绕纪实伦理、被拍摄者沟通与镜头克制展开讨论，主持人抛出的大量问题来自用户投稿。</p>
+            <span class="tag">访谈</span><span class="tag">行业观察</span><span class="tag">社区</span>
+            <div class="meta"><span>秋雩社区</span><span>2026.11.12</span><span>播放 16.8 万</span><span>点赞 3.7 千</span></div>
+            <div class="actions"><button class="act" data-like type="button">♡ 点赞</button><button class="act" data-share type="button">分享</button><button class="act" data-open="submit" type="button">报名圆桌</button></div>
+          </div>
+          <div class="vdata">1080P<br><b>8.9</b> 评分</div>
+        </article>
+
+        <article class="vrow" data-tag="正片">
+          <div class="vnum">04</div>
+          <div>
+            <h4>短片集《九月的回声》：三段关于告别的五分钟</h4>
+            <p>三位新人创作者在秋雩监制下完成的联合短片集，朴素但锋利。官方为每段附上创作手记，适合作为入门学习样本。</p>
+            <span class="tag g">正片</span><span class="tag">成长</span><span class="tag">治愈影像</span>
+            <div class="meta"><span>秋雩出品</span><span>2026.10.30</span><span>播放 19.4 万</span><span>收藏 1.6 千</span></div>
+            <div class="actions"><button class="act" data-like type="button">♡ 点赞</button><button class="act" data-fav type="button">☆ 收藏</button><button class="act" data-share type="button">复制链接</button></div>
+          </div>
+          <div class="vdata">2K<br><b>8.7</b> 评分</div>
+        </article>
+
+        <article class="vrow" data-tag="幕后">
+          <div class="vnum">05</div>
+          <div>
+            <h4>声音先行：秋雩作品里的环境声采集清单</h4>
+            <p>从江边、旧街到地下通道，完整列出设备、收音位与后期处理流程，附带可下载的声音素材包。</p>
+            <span class="tag">教程干货</span><span class="tag">实用技巧</span>
+            <div class="meta"><span>秋雩 技术组</span><span>2026.10.18</span><span>播放 11.2 万</span><span>下载 6.8 千</span></div>
+            <div class="actions"><button class="act" data-fav type="button">☆ 收藏</button><button class="act" data-share type="button">分享</button></div>
+          </div>
+          <div class="vdata">1080P<br><b>9.0</b> 评分</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>作品深度解析 · <em>关键词</em>背后的创作方法</h2>
+          <p>官方出品的长文解析，拆解秋雩两部代表作为什么被反复讨论，也回答新观众最常问的问题。</p>
+        </div>
+      </div>
+      <div class="article">
+        <h3>一、为什么是这两个作品：作品谱系中的定位</h3>
+        <p>提到秋雩，观众几乎总会同时说起《秋水之外》与《雩落长街》。这两部作品恰好落在一个创作者最重要的转折位置上：前者是秋雩第一次独立完成长片叙事的尝试，后者则是团队化拍摄与工业流程引入后的成果。把它们放在一起看，能看到一位创作者如何从“一个人扛机器”走到“带着团队对现场负责”。在秋雩官方网站的作品谱系里，这两部也被标注为入门必看，因为它们分别代表了情感密度和技术密度两个方向的极限。</p>
+        <p>更具体地说，《秋水之外》解决的是“如何让沉默有信息量”的问题。影片里主角与他人最长的对话不到两分钟，其余时间依靠环境声、水面反光和等待动作推进。秋雩在拍摄手记中写过，他删掉了原剧本中将近一半的对白，理由很朴素：当人物不愿意说，而镜头又强迫他说，观众看到的只是表演。于是我们看到的是旧书店的窗、江边反复走过的同一段路，以及那个始终没被打开的纸袋。</p>
+        <h3>二、叙事结构：一部向内，一部向外</h3>
+        <p>《雩落长街》走的是完全相反的路。它把摄影机交给街道，用七个路人的片段搭出一个夜晚的横截面：有人刚下班，有人正在等一通电话，有人只是在雨里多站了十分钟。秋雩没有为主角写完整人生，而是让每个人只出现三到五分钟，剩下的交给观众自己拼。这种拼图式结构对剪辑提出了很高要求，成片里有两处明显的时间倒错，正是刻意保留的。</p>
+        <blockquote>“我不太相信把话说尽的片子。留一点没交代的地方，观众才会替人物继续活下去。”——秋雩在幕后访谈中的原话</blockquote>
+        <p>从观众反馈看，这种结构确实产生了分歧：有人觉得《雩落长街》比《秋水之外》更自由，也有人认为它缺少一个情感落点。秋雩官方在解析中并不回避这一点，反而把两种评论并排展示，作为作品生命的一部分。对创作社区来说，这种公开面对分歧的态度，本身就是内容生态健康的表现。</p>
+        <h3>三、视听语言：色调、声音与“克制”的技术实现</h3>
+        <p>两部作品共用一套色彩逻辑：低饱和的蓝灰为底，点缀少量暖色光源。区别在于《秋水之外》把暖色放在人物身上，而《雩落长街》把暖色放在环境里——路灯、店招、车窗，人反而更冷。这不是随手调色，而是秋雩与调色师确定的叙事规则：越是靠近人物，越要看他与环境的关系。声音方面，团队坚持现场收音优先，在后期只做降噪与空间感补充，尽量不添加音乐。正片中仅有两处配乐，都出现在人物几乎没有动作的段落。</p>
+        <p>技术上，4K 修复版并不是简单提高分辨率。修复团队重新扫描了当年的原始素材，修正了高光溢出与暗部噪点，并对原声做了分层重建。对老观众，这是一次“再看一遍会看到不同东西”的体验；对新观众，这是了解秋雩最清晰的入口。</p>
+        <h3>四、社区反响：从观看走向共创</h3>
+        <p>两部作品上线后，社区累计产生超过四千条二创投稿，形式从分镜重绘、影评长文到同人音乐。秋雩官方对此保持开放：二创需标注出处、不得用于商业用途，其余不设限制。品牌持续运营的思路很明确——作品完成的一刻并非终点，观众的再解释才是内容生态真正开始活跃的时刻。也正因如此，秋雩把这两部代表作的完整幕后档案公开在官网上，供创作者逐帧学习，而不是锁在付费墙后。</p>
+        <p>从更长的视角看，秋雩最知名的 2 个作品之所以被反复提起，不仅因为完成度高，更因为它们留下了一条可被后来者继续走的路：不靠奇观，不靠煽情，靠对现场的诚实与对细节的耐心。这也是秋雩作为原创视频品牌愿意长期坚持的方向。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATORS -->
+  <section class="alt" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>创作者矩阵 · <em>社区</em>的日常活力</h2>
+          <p>围绕秋雩代表作持续产出内容的签约与特邀创作者，覆盖纪实、声音、剪辑与评论等方向。</p>
+        </div>
+        <span class="tag">46 位在册创作者</span>
+      </div>
+      <div class="creators">
+        <article class="creator">
+          <div class="avatar" style="background:linear-gradient(135deg,#c8ff3d,#7de2ff)">秋</div>
+          <h3>秋雩</h3>
+          <div class="field">导演 / 纪实影像</div>
+          <p>两部代表作《秋水之外》《雩落长街》的导演与主剪辑，偏爱自然光与现场声，认为“等”是最有力量的叙述动作。近年专注长片叙事与青年创作者培养。</p>
+          <div class="cdata"><span>作品 <b>38</b></span><span>粉丝 <b>92.4万</b></span></div>
+        </article>
+        <article class="creator">
+          <div class="avatar" style="background:linear-gradient(135deg,#f2b134,#ff8a5b)">江</div>
+          <h3>江岸拾光</h3>
+          <div class="field">城市探索 / 摄影</div>
+          <p>长期记录江边旧书店与轮渡码头，是《秋水之外》取景地的最早一批拍摄者。擅长用极简构图把城市拍出呼吸感，作品常被社区用作构图参考。</p>
+          <div class="cdata"><span>作品 <b>64</b></span><span>粉丝 <b>27.6万</b></span></div>
+        </article>
+        <article class="creator">
+          <div class="avatar" style="background:linear-gradient(135deg,#7de2ff,#8b9bff)">雨</div>
+          <h3>雨夜第十七街</h3>
+          <div class="field">声音设计 / 幕后记录</div>
+          <p>为《雩落长街》完成现场声音采集与后期分层，主张“先听见城市，再看见人”。常年在社区分享收音设备与拾音位经验，教程阅读量长期靠前。</p>
+          <div class="cdata"><span>作品 <b>41</b></span><span>粉丝 <b>18.2万</b></span></div>
+        </article>
+        <article class="creator">
+          <div class="avatar" style="background:linear-gradient(135deg,#a8f0c6,#c8ff3d)">一</div>
+          <h3>一帧慢放</h3>
+          <div class="field">剪辑教程 / 实用技巧</div>
+          <p>以拆解秋雩作品的节奏与剪辑点出名，把长镜头切成可学习的段落。视频风格克制，几乎不露脸，但每期都有可直接上手的练习清单。</p>
+          <div class="cdata"><span>作品 <b>87</b></span><span>粉丝 <b>35.1万</b></span></div>
+        </article>
+        <article class="creator">
+          <div class="avatar" style="background:linear-gradient(135deg,#ffd27d,#f2b134)">雩</div>
+          <h3>雩下茶话</h3>
+          <div class="field">人物访谈 / 文化</div>
+          <p>主持秋雩社区创作者圆桌，擅长在长对话里捕捉创作者的真实犹豫。访谈风格不做结论，只把问题留在观众心里，被社区称为“最会沉默的主持人”。</p>
+          <div class="cdata"><span>作品 <b>29</b></span><span>粉丝 <b>14.8万</b></span></div>
+        </article>
+        <article class="creator">
+          <div class="avatar" style="background:linear-gradient(135deg,#b7a8ff,#7de2ff)">林</div>
+          <h3>林间取景框</h3>
+          <div class="field">新人扶持 / 短片创作</div>
+          <p>从社区投稿中被秋雩发掘的新人创作者，首部短片即入选秋雩出品片单。作品关注小城青年与家庭关系，画面朴素，情绪准确，是内容生态里的新鲜力量。</p>
+          <div class="cdata"><span>作品 <b>12</b></span><span>粉丝 <b>7.3万</b></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>专题企划 · <em>原创</em>内容的长期主义</h2>
+          <p>秋雩围绕代表作延伸出的主题企划，持续更新中，欢迎社区创作者参与共创与投稿。</p>
+        </div>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <span class="status">更新至第 6 期 · 每月更新</span>
+          <h3>《秋水之外》取景地图</h3>
+          <p>沿着影片中的六个真实地点走一遍，附拍摄时间、机位与光线条件，鼓励观众自己再拍一次。</p>
+          <ul>
+            <li>旧书店清晨六点的窗户与柔和侧光</li>
+            <li>轮渡二层栏杆边的那段等待镜头</li>
+            <li>江堤尽头被删掉的一个长镜头</li>
+          </ul>
+          <img alt="秋雩专题取景地图中江堤与轮渡的平面示意图" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23252b34'/%3E%3Cg stroke='%23363e4a' stroke-width='2'%3E%3Cpath d='M0 90h800M0 180h800M0 270h800M0 360h800M120 0v450M280 0v450M440 0v450M600 0v450M720 0v450'/%3E%3C/g%3E%3Cpath d='M-20 320 Q200 240 400 310 T820 280' stroke='%237de2ff' stroke-width='14' fill='none' opacity='0.55'/%3E%3Cg fill='%23c8ff3d'%3E%3Ccircle cx='180' cy='300' r='13'/%3E%3Ccircle cx='392' cy='311' r='13'/%3E%3Ccircle cx='610' cy='292' r='13'/%3E%3C/g%3E%3Cg fill='%23e7e3da' font-family='sans-serif' font-size='18' font-weight='bold'%3E%3Ctext x='158' y='270'%3E01%3C/text%3E%3Ctext x='370' y='281'%3E02%3C/text%3E%3Ctext x='588' y='262'%3E03%3C/text%3E%3C/g%3E%3C/svg%3E">
+        </article>
+        <article class="topic">
+          <span class="status">征集进行中 · 12 月 20 日截止</span>
+          <h3>《雩落长街》一小时接龙计划</h3>
+          <p>以同一街区为舞台，由社区创作者接力拍摄，每人交出一分钟素材，最终由秋雩团队剪辑成联合短片。</p>
+          <ul>
+            <li>报名后领取统一拍摄说明与声音采集规范</li>
+            <li>所有入选素材将标注创作者姓名</li>
+            <li>联合短片将在官网首播并开放下载</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="alt" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>观众口碑 · 真实<em>评价</em>与讨论</h2>
+          <p>来自社区观众的短评与长评摘录，评分数据每日更新，是秋雩最看重的反馈来源之一。</p>
+        </div>
+        <div class="score"><span>综合评分 <b style="color:#c8ff3d;font-size:18px">9.3</b></span><span>基于 12,846 条评价</span></div>
+      </div>
+      <div class="comments">
+        <div class="cmt"><div class="who">@暮江_ 看过 3 遍</div><p>《秋水之外》最厉害的是它不催你。全片没有一句“你要勇敢”，但看完就是想给很久没联系的人发条消息。修复版补回来的结尾让我重新理解了这个故事。</p></div>
+        <div class="cmt"><div class="who">@小满的相机</div><p>作为摄影爱好者，我把《雩落长街》逐帧拉了三次。雨夜的路灯没有过曝，人脸也没有被硬拉亮，这种曝光取舍在真实拍摄里很难，看得出团队现场很清醒。</p></div>
+        <div class="cmt"><div class="who">@阿澈</div><p>说实话第一次看《雩落长街》有点懵，七个路人太多线了。但二刷之后忽然觉得，城市本来就是这样，你不可能认识每一个擦肩的人。这大概就是导演想说的。</p></div>
+        <div class="cmt"><div class="who">@南窗读书会</div><p>我们社群组织了线下放映，三十五个人一起看《秋水之外》，映后聊了两个小时。秋雩官方网站提供的幕后手记帮了大忙，很多讨论点都能找到原始资料。</p></div>
+        <div class="cmt"><div class="who">@剪辑学徒Lin</div><p>一帧慢放拆解那期真的救命。以前我剪长镜头只会硬切，现在懂了什么叫“让动作自己结束”。希望官方出更多这种能直接照着练的内容。</p></div>
+        <div class="cmt"><div class="who">@旧码头</div><p>取景地图我按着走了一遍，旧书店还在，老板说这些年常有人来拍照。能因为一部作品认识一座城市的一角，挺神奇的。希望专题继续更新。</p></div>
+        <div class="cmt"><div class="who">@不吃香菜</div><p>节奏对普通观众来说偏慢，我中间确实走神了一小会儿。但结尾那场雨戏值回票价，推荐给能坐得住的人，不适合当背景音放着。</p></div>
+        <div class="cmt"><div class="who">@声音采集员老周</div><p>下载了那份环境声素材包，质量比很多商业库还干净。更难得的是附了收音位说明，这才是真正的“专业”和“值得信赖”。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / PARTNERS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>企业动态 · <em>官方发布</em>与合作网络</h2>
+          <p>秋雩品牌与内容生态的最新进展，以及长期合作的伙伴机构。</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3 style="font-size:18px;margin-bottom:10px;color:var(--neon2)">近期动态</h3>
+          <ul class="news">
+            <li><time>2026.11.28</time><span>《秋水之外》4K 修复版上线，同步开放完整分镜手记下载。</span></li>
+            <li><time>2026.11.20</time><span>《雩落长街》幕后特辑发布，摄影指导首次公开现场工作流程。</span></li>
+            <li><time>2026.11.12</time><span>创作者圆桌第 5 期完成录制，观众提问首次超过内容团队提问数量。</span></li>
+            <li><time>2026.10.30</time><span>短片集《九月的回声》上线，三位新人创作者加入秋雩出品计划。</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="font-size:18px;margin-bottom:10px;color:var(--neon2)">合作伙伴</h3>
+          <div class="partners">
+            <div class="partner">江岸书店<small>取景地合作</small></div>
+            <div class="partner">南窗放映<small>线下放映伙伴</small></div>
+            <div class="partner">回声录音棚<small>声音技术支持</small></div>
+            <div class="partner">青年影像计划<small>创作者扶持</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ & SUBMIT -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>帮助中心 · 观看与<em>投稿</em>答疑</h2>
+          <p>关于代表作观看、二创授权与投稿流程的常见问题，官方持续补充。</p>
+        </div>
+        <button class="btn btn-p" data-open="submit" type="button">我要投稿</button>
+      </div>
+      <details>
+        <summary>秋雩最知名的 2 个作品是哪两部？</summary>
+        <p>是《秋水之外》与《雩落长街》。前者是秋雩独立完成的纪实长片，后者是团队化拍摄的实验纪录。两部均可在官网影像频道观看高清正版。</p>
+      </details>
+      <details>
+        <summary>观看需要付费或注册会员吗？</summary>
+        <p>官网正片与幕后内容永久免费，不设会员门槛。部分素材包与分镜手记需要登录后可下载，用于个人学习。</p>
+      </details>
+      <details>
+        <summary>可以做二次创作吗？</summary>
+        <p>欢迎二创。请标注作品出处与作者，不得用于商业用途，不得恶意剪辑歪曲原意。符合条件的二创作品可申请收录至社区专题。</p>
+      </details>
+      <details>
+        <summary>投稿需要什么条件？</summary>
+        <p>无粉丝门槛，作品需为原创且拥有完整版权，时长建议 3 至 40 分钟。提交后由内容团队在 7 个工作日内反馈。</p>
+      </details>
+      <details>
+        <summary>圆桌报名如何确认？</summary>
+        <p>提交报名后，工作人员会通过站内消息联系。每期席位有限，优先考虑有完整作品的创作者。</p>
+      </details>
+      <details>
+        <summary>为什么观看时提示切换画质？</summary>
+        <p>高清播放依赖本地网络状况。若出现卡顿，可在播放器右下角切至 1080P，或稍后重试。我们不存储任何观看记录用于广告推送。</p>
+      </details>
+      <details>
+        <summary id="submit">如何联系秋雩官方？</summary>
+        <p>可通过页面底部邮箱与合作通道联系。投稿、授权、放映合作请分别注明来意，以便更快转交对应团队。</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="margin-bottom:12px"><span class="dot">秋</span>秋雩 QIUYU</div>
+        <p style="font-size:13px;color:#8b919c;max-width:300px">秋雩官方网站 · 原创影像品牌。以真实、克制、有温度的作品连接创作者与观众，持续运营高质量内容社区。</p>
+        <p style="font-size:12.5px;color:#6f7681;margin-top:14px">合作邮箱：hello@qiuyu.example<br>投稿通道：全天开放 · 7 个工作日反馈</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#videos">影像频道</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#analysis">作品解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#creators">创作者矩阵</a></li>
+          <li><a href="#voices">观众口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#submit">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#analysis">品牌故事</a></li>
+          <li><a href="#news">合作品牌</a></li>
+          <li><a href="#hero">回到首屏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 秋雩 QIUYU 官方网站 版权所有 · 持续运营中</span>
+      <span>内容备案号：影像字第 2026-1108 号 · 正版高清 · 尊重原创</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 1900);
+  }
+
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    mTitle.textContent = title;
+    mBody.textContent = body;
+    mask.classList.add('on');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ mask.classList.remove('on'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('on'); });
+
+  // mobile nav
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){ navLinks.classList.toggle('on'); });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A') navLinks.classList.remove('on');
+  });
+
+  // search
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var v = (input.value || '').trim();
+    if(!v){
+      hint.textContent = '试试搜索“秋水之外”“雩落长街”或“幕后”，也可以输入创作者昵称。';
+      hint.classList.add('on');
+      return;
+    }
+    hint.textContent = '已为「' + v + '」匹配：秋雩代表作品与影像频道中的相关条目共 2 组重点推荐，滚动页面查看对应标签内容。';
+    hint.classList.add('on');
+    var targets = document.querySelectorAll('.vrow h4, .mini h4, .creator h3');
+    var hit = null;
+    for(var i=0;i<targets.length;i++){
+      if(targets[i].textContent.indexOf(v) > -1){ hit = targets[i]; break; }
+    }
+    var section = hit ? hit.closest('section') : document.getElementById('works');
+    if(section){
+      if(hit && hit.closest('.vrow')) hit.closest('.vrow').style.background = 'rgba(200,255,61,.06)';
+      section.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  // likes / favs
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('[data-like]');
+    if(like){
+      var on = like.classList.toggle('liked');
+      var b = like.querySelector('b');
+      if(b){
+        var n = parseFloat(b.textContent.replace(/[^0-9.]/g,''));
+        if(!isNaN(n)){
+          n = on ? n + 0.1 : n - 0.1;
+          b.textContent = n.toFixed(1) + '万';
+        }
+      }
+      toast(on ? '已点赞，感谢支持原创作品' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('[data-fav]');
+    if(fav){
+      var added = fav.classList.toggle('faved');
+      fav.textContent = added ? '★ 已收藏' : '☆ 收藏';
+      toast(added ? '已加入收藏夹' : '已从收藏夹移除');
+      return;
+    }
+    var share = e.target.closest('[data-share]');
+    if(share){
+      var link = 'https://qiuyu.example/works/qiushui';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('作品链接已复制，可分享到微信或微博'); }).catch(function(){ toast('复制失败，请手动选择链接'); });
+      } else {
+        toast('当前环境不支持自动复制，请手动分享');
+      }
+      return;
+    }
+    var cmt = e.target.closest('[data-comment]');
+    if(cmt){
+      openModal('作品评论', '《秋水之外》共 2,417 条评论：观众普遍提到结尾的雨戏与默片式调度，也有人建议先看幕后手记再看正片。完整评论区在官网作品页内持续更新。');
+      return;
+    }
+    var tagBtn = e.target.closest('[data-tag]');
+    if(tagBtn){
+      var tag = tagBtn.getAttribute('data-tag');
+      var rows = document.querySelectorAll('#videoList .vrow');
+      var visible = 0;
+      rows.forEach(function(r){
+        var t = r.getAttribute('data-tag') || '';
+        var show = (tag === '全部') || t.indexOf(tag) > -1;
+        r.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      toast('已筛选「' + tag + '」相关条目 ' + visible + ' 条');
+      return;
+    }
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      openModal('秋雩社区投稿', '投稿通道面向所有原创作者开放：填写作品链接与 100 字简介，注明拍摄时间与素材来源。提交后 7 个工作日内反馈，入选作品将进入秋雩出品片单并获得官网展示位。');
+      return;
+    }
+  });
+
+  // to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('on'); else toTop.classList.remove('on');
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  // count up
+  var counted = false;
+  function countUp(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var start = performance.now();
+      var dur = 1100;
+      function step(t){
+        var p = Math.min((t - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased);
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  var hero = document.getElementById('hero');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting) countUp(); });
+    }, {threshold:.3});
+    io.observe(hero);
+  } else { countUp(); }
+})();
+</script>
+</body>
+</html>
